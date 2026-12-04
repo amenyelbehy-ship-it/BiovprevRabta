@@ -70,22 +70,32 @@ Le projet utilise les technologies suivantes :
 
 Le projet est organisé selon une structure React :
 
-```text
-bioprev-react/
-│
-├── public/
-│
-├── src/
-│   ├── main.jsx
-│   ├── App.jsx
-│   ├── data.js
-│   └── styles.css
-│
+``````
+BioPrev/
 ├── index.html
 ├── package.json
-├── package-lock.json
 ├── vite.config.js
-└── README.md
+├── demo/
+│   └── BioPrev_demo_jury.mp4   vidéo de démonstration pour le jury
+└── src/
+    ├── main.jsx          point d'entrée : monte <App /> dans #root
+    ├── App.jsx           état global, navigation, authentification
+    ├── data.js           données de démonstration des équipements
+    ├── utils.js          fonctions utilitaires (dates, hachage, stockage)
+    ├── styles.css        thème et mise en page
+    └── components/
+        ├── Login.jsx        connexion et création de compte
+        ├── Sidebar.jsx      menu latéral
+        ├── Header.jsx       recherche, notifications, menu du compte
+        ├── Dashboard.jsx    statistiques et alertes
+        ├── Equipments.jsx   liste, fiche et ajout d'équipement
+        ├── Calendar.jsx     calendrier de maintenance
+        ├── Report.jsx       signalement d'une panne
+        ├── Procedures.jsx   suivi des dossiers de réparation
+        ├── Provider.jsx     espace prestataire
+        ├── QRCode.jsx       QR code d'équipement
+        └── Tag.jsx          étiquette d'état
+```
 ```
 
 ## 6. Prérequis
@@ -109,7 +119,7 @@ https://nodejs.org/
 Cloner le dépôt GitHub :
 
 ```bash
-git clone https://github.com/amenyelbehby-ship-it/BiovprevRabta.git
+
 ```
 
 Il est également possible de télécharger le projet au format ZIP depuis GitHub.
